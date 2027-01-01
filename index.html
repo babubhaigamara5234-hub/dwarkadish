@@ -1,0 +1,281 @@
+Action: read({"request":[{"path":"/app/design_guidelines.json"},{"path":"/app/frontend/src/index.css"},{"path":"/app/frontend/src/pages/Home.tsx"},{"path":"/app/frontend/src/lib/api.ts"},{"path":"/app/frontend/src/main.tsx"},{"path":"/app/frontend/index.html"},{"path":"/app/backend/lib/db.py"}]})
+Observation: ===FILE: /app/design_guidelines.json
+/app/design_guidelines.json:
+1|{
+2|  "theme": "light",
+3|  "archetype": "LUXURY_HERITAGE_INDIAN",
+4|  "brand_identity": {
+5|    "name": "Dwarkadhish Imitation",
+6|    "gujarati_name": "દ્વારકાધીશ ઇમિટેશન",
+7|    "tagline": "Elegance For Every You",
+8|    "gujarati_tagline": "દરેક અંદાજ માટે શાહી સુંદરતા",
+9|    "wholesale_phone": "+91 9429942135",
+10|    "wholesale_whatsapp": "919429942135",
+11|    "tone": "Regal, Warm, Trustworthy, Culturally Deep & Contemporary Gujarati Wholesale & Retail Storefront"
+12|  },
+13|  "typography": {
+14|    "headline_font": "'Playfair Display Variable', 'Cormorant Garamond', Georgia, serif",
+15|    "body_font": "'Plus Jakarta Sans Variable', 'Geist Variable', 'Noto Sans Gujarati', sans-serif",
+16|    "gujarati_accent_font": "'Noto Sans Gujarati', 'Shruti', 'Gujarati Sangam MN', sans-serif",
+17|    "hierarchy": {
+18|      "hero_h1": "text-3xl sm:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-[#4a0e1f] leading-tight",
+19|      "section_h2": "text-2xl sm:text-3xl font-serif font-bold text-[#4a0e1f] tracking-tight",
+20|      "subsection_h3": "text-lg sm:text-xl font-serif font-semibold text-[#320713]",
+21|      "card_title": "text-base sm:text-lg font-semibold text-[#2b2220] tracking-normal",
+22|      "body": "text-sm sm:text-base text-[#4a3b32] leading-relaxed",
+23|      "caption_badge": "text-xs font-bold uppercase tracking-wider text-[#b8860b]"
+24|    },
+25|    "guidelines": "Never use Inter or generic sans for headers. Use Playfair Display with rich serif character. Headings must have tight tracking. Category tabs and Gujarati product labels must be crisp, legible, with generous line-height."
+26|  },
+27|  "colors": {
+28|    "palette": {
+29|      "maroon": "#4a0e1f",
+30|      "maroon_dark": "#320713",
+31|      "maroon_light": "#6d1831",
+32|      "gold": "#f5d08a",
+33|      "gold_dark": "#b8860b",
+34|      "gold_light": "#fef7e7",
+35|      "gold_border": "#eadbc0",
+36|      "bg_ivory": "#fdfbf7",
+37|      "bg_card": "#ffffff",
+38|      "text_main": "#2b2220",
+39|      "text_muted": "#6b5c58",
+40|      "success_whatsapp": "#25D366",
+41|      "success_whatsapp_hover": "#1ebd58"
+42|    },
+43|    "surface_rules": {
+44|      "header_bg": "bg-white/90 backdrop-blur-md border-b border-[#eadbc0] shadow-sm",
+45|      "top_bar": "bg-[#320713] text-[#f5d08a] border-b border-[#4a0e1f]",
+46|      "hero_card": "bg-gradient-to-br from-[#4a0e1f] via-[#320713] to-[#20040c] text-[#fdfbf7] border-2 border-[#b8860b]/40 shadow-xl rounded-2xl",
+47|      "product_card": "bg-white border border-[#eadbc0] hover:border-[#b8860b] shadow-sm hover:shadow-md transition-all duration-200 rounded-xl",
+48|      "category_pill_active": "bg-[#4a0e1f] text-[#f5d08a] border-[#b8860b] shadow-sm font-semibold",
+49|      "category_pill_inactive": "bg-white text-[#4a0e1f] border-[#eadbc0] hover:border-[#b8860b] hover:bg-[#fef7e7]",
+50|      "admin_badge": "bg-[#fff7e6] text-[#4a0e1f] border border-[#b8860b]",
+51|      "whatsapp_button": "bg-[#25D366] hover:bg-[#1ebd58] text-white font-bold shadow-md hover:shadow-lg"
+52|    }
+53|  },
+54|  "layout_and_grids": {
+55|    "container_max_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+56|    "top_announcement_bar": "w-full py-2 px-4 flex flex-wrap justify-between items-center text-xs tracking-wider",
+57|    "header_structure": "sticky top-0 z-50 flex items-center justify-between py-3 px-4 sm:px-8 gap-4",
+58|    "features_grid": "grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 my-6",
+59|    "categories_scroll": "flex items-center gap-2 overflow-x-auto py-2 scrollbar-none snap-x",
+60|    "products_grid": "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6 my-6",
+61|    "cart_drawer": "fixed inset-y-0 right-0 z-50 w-full max-w-md bg-[#fdfbf7] shadow-2xl border-l border-[#eadbc0] flex flex-col",
+62|    "admin_modal": "fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
+63|  },
+64|  "image_urls": {
+65|    "hero_banner_fallback": {
+66|      "url": "https://images.unsplash.com/photo-1617633150878-7df1d12a9a57?crop=entropy&cs=srgb&fm=jpg&q=85",
+67|      "description": "Exquisite Indian bridal portrait in traditional red and gold attire with royal antique kundan jewelry set",
+68|      "category": "hero_banner"
+69|    },
+70|    "hero_secondary_accent": {
+71|      "url": "https://images.unsplash.com/photo-1756483560049-e7b2208f99a0?crop=entropy&cs=srgb&fm=jpg&q=85",
+72|      "description": "Smiling Indian woman adorned in traditional Dwarkadhish style imitation jewelry and choker",
+73|      "category": "hero_accent"
+74|    },
+75|    "products": [
+76|      {
+77|        "id": "p-1",
+78|        "title_en": "Royal Kundan Bridal Choker Set",
+79|        "title_gu": "રોયલ કુંદન બ્રાઇડલ ચોકર સેટ",
+80|        "category_gu": "બ્રાઇડલ સેટ",
+81|        "category_en": "Bridal Set",
+82|        "price": 1850,
+83|        "mrp": 3200,
+84|        "image_url": "https://images.pexels.com/photos/14825259/pexels-photo-14825259.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+85|        "badge": "બેસ્ટ સેલર"
+86|      },
+87|      {
+88|        "id": "p-2",
+89|        "title_en": "Antique Gold Plated Lakshmi Haar",
+90|        "title_gu": "એન્ટિક ગોલ્ડ પ્લેટેડ લક્ષ્મી હાર",
+91|        "category_gu": "નેકલેસ",
+92|        "category_en": "Necklace",
+93|        "price": 1250,
+94|        "mrp": 2400,
+95|        "image_url": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=srgb&fm=jpg&q=85",
+96|        "badge": "હોલસેલ રેટ"
+97|      },
+98|      {
+99|        "id": "p-3",
+100|        "title_en": "Kundan Jadau Pendant Mala",
+101|        "title_gu": "કુંદન જડતર પેન્ડલ માળા",
+102|        "category_gu": "પેન્ડલ",
+103|        "category_en": "Pendant",
+104|        "price": 680,
+105|        "mrp": 1299,
+106|        "image_url": "https://images.pexels.com/photos/5820156/pexels-photo-5820156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+107|        "badge": "નવું આગમન"
+108|      },
+109|      {
+110|        "id": "p-4",
+111|        "title_en": "Traditional Rajasthani Borla Maang Tikka",
+112|        "title_gu": "પરંપરાગત રાજસ્થાની માંગ ટીકા",
+113|        "category_gu": "માંગ ટીકા",
+114|        "category_en": "Maang Tikka",
+115|        "price": 420,
+116|        "mrp": 799,
+117|        "image_url": "https://images.pexels.com/photos/9157350/pexels-photo-9157350.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+118|        "badge": "ગરબા સ્પેશ્યલ"
+119|      },
+120|      {
+121|        "id": "p-5",
+122|        "title_en": "Gold Plated Kada & Bangle Combo (Pair)",
+123|        "title_gu": "સોના જેવા ગોલ્ડ પ્લેટેડ બંગડી સેટ",
+124|        "category_gu": "બંગડી",
+125|        "category_en": "Bangles",
+126|        "price": 540,
+127|        "mrp": 999,
+128|        "image_url": "https://images.pexels.com/photos/34517677/pexels-photo-34517677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+129|        "badge": "ડેઇલી વેર"
+130|      },
+131|      {
+132|        "id": "p-6",
+133|        "title_en": "Temple Gold Chain & Daily Mangalsutra",
+134|        "title_gu": "ટેમ્પલ ગોલ્ડ ચેઈન અને મંગળસૂત્ર",
+135|        "category_gu": "મંગળસૂત્ર",
+136|        "category_en": "Mangalsutra",
+137|        "price": 490,
+138|        "mrp": 890,
+139|        "image_url": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=srgb&fm=jpg&q=85",
+140|        "badge": "પ્રીમિયમ પ્લેટિંગ"
+141|      },
+142|      {
+143|        "id": "p-7",
+144|        "title_en": "Emerald Green Kundan Statement Ring",
+145|        "title_gu": "પન્ના ગ્રીન કુંદન સ્ટેટમેન્ટ રિંગ / અંગૂઠી",
+146|        "category_gu": "રિંગ",
+147|        "category_en": "Rings",
+148|        "price": 320,
+149|        "mrp": 650,
+150|        "image_url": "https://images.unsplash.com/photo-1608042314453-ae338d80c427?crop=entropy&cs=srgb&fm=jpg&q=85",
+151|        "badge": "ટ્રેન્ડિંગ"
+152|      },
+153|      {
+154|        "id": "p-8",
+155|        "title_en": "Peacock Meenakari Jhumka Earrings",
+156|        "title_gu": "મોર મીનાકારી ઝુમખા ઇયરિંગ્સ",
+157|        "category_gu": "ઇયરિંગ્સ",
+158|        "category_en": "Earrings",
+159|        "price": 380,
+160|        "mrp": 750,
+161|        "image_url": "https://images.unsplash.com/photo-1721807644561-9efcabee5c42?crop=entropy&cs=srgb&fm=jpg&q=85",
+162|        "badge": "હોટ ડીલ"
+163|      },
+164|      {
+165|        "id": "p-9",
+166|        "title_en": "Navratri Special Choker & Hathphool Combo",
+167|        "title_gu": "નવરાત્રી સ્પેશ્યલ ચોકર અને હાથફૂલ સેટ",
+168|        "category_gu": "ચોકર",
+169|        "category_en": "Choker",
+170|        "price": 890,
+171|        "mrp": 1690,
+172|        "image_url": "https://images.unsplash.com/photo-1682823544433-aae34df4e3da?crop=entropy&cs=srgb&fm=jpg&q=85",
+173|        "badge": "નવરાત્રી કલેક્શન"
+174|      }
+175|    ]
+176|  },
+177|  "features_list": [
+178|    {
+179|      "icon": "Award",
+180|      "title_gu": "🏅 પ્રીમિયમ ફિનિશ",
+181|      "sub_gu": "બારીક પોલિશિંગ અને બેસ્ટ સ્ટોન વર્ક",
+182|      "title_en": "Premium Finish",
+183|      "sub_en": "Crafted with fine plating & stones"
+184|    },
+185|    {
+186|      "icon": "ShieldCheck",
+187|      "title_gu": "🛡️ ડાયરેક્ટ ભાવ",
+188|      "sub_gu": "રીટેલ તેમજ હોલસેલ વેપાર માટે સ્પેશ્યલ રેટ્સ",
+189|      "title_en": "Direct Pricing",
+190|      "sub_en": "Best retail & wholesale rates"
+191|    },
+192|    {
+193|      "icon": "PackageCheck",
+194|      "title_gu": "📦 સુરક્ષિત ડિસ્પેચ",
+195|      "sub_gu": "ઓલ ઓવર ગુજરાત અને ભારતભરમાં સુરક્ષિત પાર્સલ",
+196|      "title_en": "Safe Dispatch",
+197|      "sub_en": "Secure packaging & shipping"
+198|    },
+199|    {
+200|      "icon": "MessageCircle",
+201|      "title_gu": "✨ કસ્ટમ ઓર્ડર્સ",
+202|      "sub_gu": "વોટ્સએપ પર ત્વરિત ઈન્ક્વાયરી અને બુકિંગ",
+203|      "title_en": "Custom Orders",
+204|      "sub_en": "Instant WhatsApp inquiry & booking"
+205|    }
+206|  ],
+207|  "categories_gujarati": [
+208|    "બધી જ્વેલરી",
+209|    "નેકલેસ",
+210|    "રિંગ",
+211|    "પેન્ડલ",
+212|    "ઇયરિંગ્સ",
+213|    "બ્રેસલેટ",
+214|    "બંગડી",
+215|    "મંગળસૂત્ર",
+216|    "પાયલ",
+217|    "નથણી",
+218|    "માંગ ટીકા",
+219|    "કમરબંધ",
+220|    "ચેઈન",
+221|    "બ્રાઇડલ સેટ",
+222|    "ચોકર",
+223|    "અંગૂઠી સેટ"
+224|  ],
+225|  "key_components_to_build": [
+226|    {
+227|      "component_name": "TopAnnouncementBar",
+228|      "purpose": "Displays wholesale contact info (+91 9429942135), Gujarati wholesale/retail badge, and quick WhatsApp link with gold accents on dark maroon background.",
+229|      "testid": "top-announcement-bar"
+230|    },
+231|    {
+232|      "component_name": "StoreHeader",
+233|      "purpose": "Sticky branded header with 'DI' royal emblem badge, 'DWARKADHISH IMITATION' title and 'Elegance For Every You' subline, Admin login toggle button ('🔒 એડમિન'), and Cart trigger ('🛒 કાર્ટ (N)') button with total counter.",
+234|      "testid": "store-header"
+235|    },
+236|    {
+237|      "component_name": "HeroBanner",
+238|      "purpose": "Grand festive royal jewelry showcase with DGP Dwarkadhish Imitation branding, fallback image, Gujarati call-to-actions, wholesale enquiry button, and trust indicators.",
+239|      "testid": "hero-banner-section"
+240|    },
+241|    {
+242|      "component_name": "FeaturesGrid",
+243|      "purpose": "Displays 4 distinct value cards with gold border, subtle shadows, Gujarati + English bilingual highlights.",
+244|      "testid": "features-grid"
+245|    },
+246|    {
+247|      "component_name": "CategoryPills",
+248|      "purpose": "Horizontally scrolling bilingual Gujarati category selector with active state styling, search filter, and category counters.",
+249|      "testid": "category-pills"
+250|    },
+251|    {
+252|      "component_name": "ProductsGrid",
+253|      "purpose": "Responsive 2/3/4 column grid of imitation jewelry cards with high-res images, price badge, discount %, Add to Cart ('કાર્ટમાં ઉમેરો') and Buy Now ('તરત ખરીદો') buttons, plus Admin Delete button when logged in.",
+254|      "testid": "products-grid"
+255|    },
+256|    {
+257|      "component_name": "CartDrawer",
+258|      "purpose": "Slide-over cart drawer with product list, item quantities, subtotal, shipping note, and direct 'ઓર્ડર વોટ્સએપ પર મોકલો' checkout button.",
+259|      "testid": "cart-drawer"
+260|    },
+261|    {
+262|      "component_name": "WhatsAppOrderModal",
+263|      "purpose": "Form collecting Customer Name, Mobile Number, Full Address/City, Pincode, and Wholesale/Retail note that formats a polished Gujarati + English WhatsApp message and redirects to https://wa.me/919429942135.",
+264|      "testid": "whatsapp-order-modal"
+265|    },
+266|    {
+267|      "component_name": "AdminModal",
+268|      "purpose": "Secure modal with PIN/password login (e.g. 'dwarka2026' or 'admin123') enabling Admin Mode. In admin mode, shows 'નવી પ્રોડક્ટ ઉમેરો' (Add Product) form with image URL, Gujarati title, category dropdown, price, and delete buttons on cards.",
+269|      "testid": "admin-modal"
+270|    },
+271|    {
+272|      "component_name": "StoreFooter",
+273|      "purpose": "Deep maroon footer with gold filigree accents, store address, phone numbers, wholesale inquiries, Gujarati blessings, and trust badges.",
+274|      "testid": "store-footer"
+275|    }
+276|  ],
+277|  "whatsapp_template": {
+278|    "target_number": "919429942135",
